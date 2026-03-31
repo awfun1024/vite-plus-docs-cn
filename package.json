@@ -1,0 +1,21 @@
+{
+  "name": "vite-plus-docs-cn",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs"
+  },
+  "dependencies": {
+    "@iconify/vue": "^5.0.0",
+    "@rive-app/canvas": "^2.27.0",
+    "reka-ui": "^2.7.0",
+    "vue3-carousel": "^0.16.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.0",
+    "tailwindcss": "^4.1.0",
+    "vitepress": "^1.6.3"
+  }
+}

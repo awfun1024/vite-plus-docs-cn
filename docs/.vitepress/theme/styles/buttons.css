@@ -1,0 +1,45 @@
+/* === Button Styles === */
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.625rem 1.25rem;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.5;
+  border-radius: 0.5rem;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  /* border: 1px solid var(--color-stroke); */
+  background: var(--color-white);
+  color: var(--color-primary);
+}
+
+.button:hover {
+  border-color: #a1a1aa;
+}
+
+.button--primary {
+  background: var(--color-brand);
+  color: var(--color-white);
+  border-color: var(--color-brand);
+}
+
+.button--primary:hover {
+  opacity: 0.9;
+  border-color: var(--color-brand);
+}
+
+.button--white {
+  background: var(--color-white);
+  color: var(--color-space);
+  border-color: var(--color-white);
+}
+
+.button--white:hover {
+  background: #f4f4f5;
+  border-color: #f4f4f5;
+}

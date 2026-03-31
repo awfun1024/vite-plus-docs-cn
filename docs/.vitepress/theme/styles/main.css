@@ -1,0 +1,79 @@
+@import 'tailwindcss';
+@import './vars.css';
+@import './buttons.css';
+@import './terminal.css';
+@import './overrides.css';
+
+/* Tailwind v4 theme customization */
+@theme {
+  --color-brand: #4f30e8;
+  --color-stroke: #e4e4e7;
+  --color-wine: #111;
+  --color-beige: #fafaf9;
+  --color-space: #0f0f10;
+  --color-nickel: #52525b;
+  --color-grey: #71717a;
+  --color-ruby: #ef4444;
+  --color-zest: #22c55e;
+  --color-fire: #f97316;
+}
+
+/* Marketing layout font override */
+.marketing-layout {
+  font-family: var(--font-sans);
+}
+
+.marketing-layout h1,
+.marketing-layout h2,
+.marketing-layout h3,
+.marketing-layout h4,
+.marketing-layout h5,
+.marketing-layout h6 {
+  font-family: var(--font-sans);
+  color: var(--color-primary);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.marketing-layout h1 {
+  font-size: 3.25rem;
+  letter-spacing: -0.02em;
+}
+
+.marketing-layout h2 {
+  font-size: 2.25rem;
+  letter-spacing: -0.015em;
+}
+
+.marketing-layout h3 {
+  font-size: 1.75rem;
+}
+
+.marketing-layout h4 {
+  font-size: 1.375rem;
+}
+
+.marketing-layout h5 {
+  font-size: 1.125rem;
+}
+
+.marketing-layout h6 {
+  font-size: 0.9375rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 500;
+}
+
+.marketing-layout p {
+  color: var(--color-grey);
+  line-height: 1.65;
+}
+
+@media (max-width: 640px) {
+  .marketing-layout h1 {
+    font-size: 2.25rem;
+  }
+  .marketing-layout h2 {
+    font-size: 1.75rem;
+  }
+}

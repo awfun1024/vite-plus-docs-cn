@@ -1,0 +1,51 @@
+/* === CSS Variables / Design Tokens === */
+
+:root {
+  /* Brand colors */
+  --color-brand: #4f30e8;
+  --color-brand-light: #6b77f8;
+  --color-primary: #0f0f10;
+  --color-white: #ffffff;
+  --color-grey: #71717a;
+  --color-nickel: #52525b;
+  --color-stroke: #e4e4e7;
+  --color-beige: #fafaf9;
+  --color-wine: #111;
+  --color-space: #0f0f10;
+  --color-ruby: #ef4444;
+  --color-zest: #22c55e;
+  --color-fire: #f97316;
+
+  /* Terminal */
+  --terminal-blue: #818cf8;
+
+  /* Font families */
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'Cascadia Code', 'Source Code Pro', monospace;
+
+  /* VitePress overrides */
+  --vp-c-brand-1: #4f30e8;
+  --vp-c-brand-2: #5b3dee;
+  --vp-c-brand-3: #4f30e8;
+  --vp-c-brand-soft: rgba(79, 48, 232, 0.14);
+}
+
+.dark {
+  --color-brand: #6b77f8;
+  --color-primary: #f4f4f5;
+  --color-stroke: #27272a;
+  --color-beige: #18181b;
+  --color-wine: #111;
+  --color-space: #0f0f10;
+
+  --vp-c-brand-1: #6b77f8;
+  --vp-c-brand-2: #818cf8;
+  --vp-c-brand-3: #6b77f8;
+  --vp-c-brand-soft: rgba(107, 119, 248, 0.14);
+}
+
+/* Theme overrides for data-theme="dark" sections */
+[data-theme='dark'] {
+  --color-primary: #f4f4f5;
+  --color-stroke: #27272a;
+}
